@@ -1,5 +1,5 @@
 venv/
 __pycache__/
-data/
-*.joblib
+data/*.csv
+data/*.joblib
 *.pkl
